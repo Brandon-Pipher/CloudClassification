@@ -1,0 +1,34 @@
+[project]
+authors = [{name = "Brandon Pipher", email = "mail@brandonpipher.com"}]
+dependencies = []
+name = "CloudClassification"
+requires-python = ">= 3.11"
+version = "0.1.0"
+
+[build-system]
+build-backend = "hatchling.build"
+requires = ["hatchling"]
+
+[tool.pixi.workspace]
+channels = ["conda-forge"]
+platforms = ["linux-64"]
+
+[tool.pixi.pypi-dependencies]
+cloudclassification = { path = ".", editable = true }
+
+[tool.pixi.tasks]
+
+[tool.pixi.system-requirements]
+cuda = "12.0"
+
+[tool.pixi.dependencies]
+python = ">=3.11"
+pytorch-gpu = ">=2.10.0,<3"
+cuda-version = ">=12.9,<13"
+torchvision = ">=0.25.0,<0.26"
+jupyterlab = ">=4.5.4,<5"
+tensorboard = ">=2.20.0,<3"
+scikit-learn = ">=1.8.0,<2"
+pandas = ">=3.0.1,<4"
+matplotlib = ">=3.10.8,<4"
+seaborn = ">=0.13.2,<0.14"

@@ -1,0 +1,10 @@
+# Creation
+cd /Projects/
+pixi init CloudClassification --format pyproject
+cd CloudClassification
+git init
+git branch -M main
+
+# Data
+# https://www.kaggle.com/competitions/cloud-type-classification2
+Extract zip and into data/ folder.
