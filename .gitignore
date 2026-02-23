@@ -3,3 +3,8 @@
 !.pixi/config.toml
 /data/
 *.zip
+
+# Python
+__pycache__/
+
+.ipynb_checkpoints/

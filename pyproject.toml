@@ -22,7 +22,6 @@ cloudclassification = { path = ".", editable = true }
 cuda = "12.0"
 
 [tool.pixi.dependencies]
-python = ">=3.11"
 pytorch-gpu = ">=2.10.0,<3"
 cuda-version = ">=12.9,<13"
 torchvision = ">=0.25.0,<0.26"

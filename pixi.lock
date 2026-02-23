@@ -729,7 +729,7 @@ packages:
 - pypi: ./
   name: cloudclassification
   version: 0.1.0
-  sha256: 5c379f7347b8db872709cb2b1d8d3f366a3e467caf9c6c0b0e626bfea295d40b
+  sha256: f1cc0e3443b694aa2f270113657cdd85e46e7fe9914e55017cb1a780216fe9ae
   requires_python: '>=3.11'
 - conda: https://conda.anaconda.org/conda-forge/noarch/comm-0.2.3-pyhe01879c_0.conda
   sha256: 576a44729314ad9e4e5ebe055fbf48beb8116b60e58f9070278985b2b634f212
